@@ -1,0 +1,29 @@
+{
+    "extension_map": {
+        "Documents": [
+            ".pdf", ".doc", ".docx", ".txt", ".odt", ".rtf", ".tex", ".wpd"
+        ],
+        "Images": [
+            ".jpg", ".jpeg", ".png", ".gif", ".bmp", ".svg", ".tiff", ".heic"
+        ],
+        "Audio": [
+            ".mp3", ".wav", ".m4a", ".flac", ".aac", ".ogg"
+        ],
+        "Videos": [
+            ".mp4", ".mov", ".avi", ".mkv", ".wmv", ".flv"
+        ],
+        "Archives": [
+            ".zip", ".rar", ".7z", ".tar", ".gz"
+        ],
+        "Scripts": [
+            ".py", ".js", ".html", ".css", ".java", ".cpp", ".c", ".sh"
+        ],
+        "Presentations": [
+            ".ppt", ".pptx", ".key", ".odp"
+        ],
+        "Spreadsheets": [
+            ".xls", ".xlsx", ".csv", ".ods"
+        ]
+    },
+    "uncategorized_folder": "Other"
+}
